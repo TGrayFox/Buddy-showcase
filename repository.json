@@ -1,0 +1,14 @@
+{
+  "name": "Buddy-showcase",
+  "description": "Engineering showcase of Buddy: personal-assistant architecture, queued jobs, approval controls and Android companion development.",
+  "topics": [
+    "nodejs",
+    "javascript",
+    "python",
+    "personal-assistant",
+    "android",
+    "human-in-the-loop",
+    "ai-assisted-development"
+  ],
+  "homepage": "https://ekn8xt.com"
+}

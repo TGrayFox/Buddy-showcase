@@ -1,0 +1,7 @@
+flowchart LR
+  UI["Dashboard / Android companion"] --> JOB["Job handlers"]
+  JOB --> PROPOSE["Proposed operation"]
+  PROPOSE --> APPROVAL["Explicit approval checks"]
+  APPROVAL --> TOOL["Tool adapters"]
+  TOOL --> LOCAL["Local resources"]
+  MODEL["Configured model provider"] -.-> JOB
